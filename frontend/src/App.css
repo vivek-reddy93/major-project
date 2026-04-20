@@ -1,0 +1,123 @@
+:root {
+  --primary-color: #E63946;
+  --secondary-color: #457B9D;
+  --background-color: #F1FAEE;
+  --text-color: #1D3557;
+  --accent-color: #A8DADC;
+  --danger-color: #D00000;
+  --warning-color: #FFB703;
+  --success-color: #2A9D8F;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  /* Changed from center to allow scrolling */
+  align-items: center;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 10px 20px;
+}
+
+.btn-primary:hover {
+  background-color: #c92a36;
+}
+
+.btn-sm {
+  padding: 6px 12px;
+  font-size: 0.9rem;
+  background-color: var(--secondary-color);
+  color: white;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--text-color);
+}
+
+.alert-item {
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border-left: 5px solid gray;
+  background: white;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.alert-item.critical {
+  border-left-color: var(--danger-color);
+  background-color: #fff0f0;
+}
+
+.alert-item.high {
+  border-left-color: var(--primary-color);
+}
+
+.alert-item.medium {
+  border-left-color: var(--warning-color);
+}
+
+/* Badge Styles */
+.badge {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  margin-left: 0.5rem;
+  color: white;
+}
+
+.badge.critical {
+  background-color: #dc2626;
+}
+
+.badge.high {
+  background-color: #ea580c;
+}
+
+.badge.medium {
+  background-color: #ca8a04;
+}
+
+.badge.low {
+  background-color: #16a34a;
+}
+
+.alert-item p {
+  margin: 0.5rem 0;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.alert-item .time {
+  font-size: 0.8rem;
+  color: #999;
+  display: block;
+  margin-top: 0.5rem;
+}
